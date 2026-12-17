@@ -614,8 +614,7 @@ const SISTER_SITES = [
   ["거래 증빙 도우미", "https://goatool.com/"],
   ["농사 비교 월드컵", "https://occultworldcup.com/"],
   ["농업 정책자금 백과", "https://policyfundpedia.com/"],
-  ["농기계 자산 수첩", "https://megapureunasset.kr/"],
-  ["농기계 탁송 견적 비교", "https://tripmarking.com/"]
+  ["농기계 자산 수첩", "https://megapureunasset.kr/"]
 ];
 
 trust("/about/", "서비스 소개", "영농폐기물 집하장 지도가 하는 일과 대상, 운영자 제이 미디어(대표 이정우)의 사업자 정보와 연락처, 보리장터와의 관계, 운영 비용과 광고, 주소 자료를 다룬 방법을 설명합니다.", "가까운 집하장 주소를 빨리 찾도록 돕습니다", "영농폐기물 집하장 지도는 한국환경공단 공개자료에 실린 전국 공동집하장 주소를 지역별로 찾고, 품목별 배출 방법을 공식 안내로 정리한 서비스입니다.", `
